@@ -1,4 +1,4 @@
- �x�ʴ���ń�XV�u?���X}��:�!��
+ ���g��A�6������ɞ_��ֻ��V�p��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1835,7 +1835,7 @@ jianding24*miaoban-astrobox-release283a6780:media/icon.pngBmedia/cover.jpgJ
 xmrw5xringZxmrw6Zxmb11Zxmb11nfcb
 force_paidp�
 com.liang.xicalc曦计算器	quick_app"LiangMengxi*Xian-Caculator24f2fac0:media/icon.pngBmedia/cover.pngJ	计算器J小米Watch S5J多功能计算器RxiaomiZxmws5Zxmws441Zxmws4Zxmws541p�
-com.ydnac.mgss猛鬼公寓	quick_app"	sharpice6* astrobox-resource-com-ydnac-mgss23daa9ac:media/logo.pngBmedia/mg.pngJ猛鬼宿舍J猛鬼公寓J塔防J恐怖J躺平发育RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+com.ydnac.mgss猛鬼公寓	quick_app"	sharpice6* astrobox-resource-com-ydnac-mgss2d6c69dd:media/logo.pngBmedia/mg.pngJ猛鬼宿舍J猛鬼公寓J塔防J恐怖J躺平发育RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 979896141003像素小骷髅	watchface"mechanic42d-alt*astrobox-resource-979896141003208b55ee:media/小骷髅.pngBmedia/download-5.jpgJ像素J宠物J骷髅RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -1935,11 +1935,7 @@ force_paidp�
 game.alex.horizonrace037Горизонт	quick_app"Alex-De-Vep**astrobox-resource-game.alex.horizonrace037292f62f1:icon.pngB	cover.pngJигрыJ
 гонкиJаркадаRxiaomiZxmb10p�
 game.alex.poultryraidPoultry Raid	quick_app"Alex-De-Vep*'astrobox-resource-game.alex.poultryraid2a3767fc:icon.pngB	cover.pngJигрыJаркадаJ
-шутерRxiaomiZxmb10p�
-moe.mcns.EclipseEclipse星语	quick_app"FelixFan-CN*"astrobox-resource-moe-mcns-eclipse2b33d9f8:media/icon_round.pngB.media/504068dfb1bd9227b930db5bda5cb60f_720.pngJAIJ聊天J独立J助手J工具JJSJ脚本RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
-xmws4xringZxmws4Zxmws441Zxmws541Zxmws5b
-force_paidp�
+шутерRxiaomiZxmb10p�
 979873086943翻点 fandian	watchface"
 Hobjl-lian*astrobox-resource-97987308694322d810ab:media/icon-256.pngBmedia/cover-1200x800.pngJHobjlJ表盘J免费RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
@@ -4098,9 +4094,7 @@ force_paidp�
 com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics2c67201c:media/icon.pngB1media/腕上歌词本_头图_v22_三源搜索.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 com.shatangju.play.lotower罗罗大冒险	quick_app"andros92*,astrobox-resource-com-shatangju-play-lotower2267b04d:media/icon.pngBmedia/cover.pngJ解谜J推箱J迷宫RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
-xmrw5xringZxmrw6p�
-979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release22983761:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pb
-force_paidp�
+xmrw5xringZxmrw6p�
 com.skillman.xiuxian修仙	quick_app"QiYongWu*&astrobox-resource-com-skillman-xiuxian2e7acd7f:media/logo.pngBmedia/宣传海报.pngJ修仙J古风J游戏J修仙游戏J修炼J炼丹J仙宠J功法J门派J战斗J突破J飞仙RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
@@ -4267,8 +4261,7 @@ force_paidp�
 com.flashingchen.wanbao腕报	quick_app"FlashingChen*)astrobox-resource-com-flashingchen-wanbao2e9b686d:media/腕报新图标-1.2.3.pngBmedia/1-封面.pngJAI资讯J额度监控J开源J	快应用J腕报RxiaomiZ
 xmrw5xringp�
 com.shatangju.play.wreckit	拆屋工	quick_app"andros92*,astrobox-resource-com-shatangju-play-wreckit2ef7c510:media/icon.pngBmedia/cover.pngJ拆除J平台J策略RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
-xmrw5xringZxmrw6p�
-pastel-glass渐变柔光玻璃res_pack"linkshu-hub*metalglass-xiaomivela-linkshu23649070:media/图标_上传用.pngBmedia/封面_图标包.jpgJcoronaJcanopusJpastelglassRxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcZxmb10pZxmb9pp�
+xmrw5xringZxmrw6p�
 979898363545叠色印记	watchface"mechanic42d-alt*astrobox-resource-979898363545269f8d82:media/icon.pngBmedia/cover.jpgJ彩色数字J叠色J纸艺J彩条J	立体感J双行时间J日期J电量J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979842095631星频	watchface"mechanic42d-alt*astrobox-resource-9798420956312053a769:media/icon.pngBmedia/cover.jpgJ动态表盘J耳机J声波J音乐主题J	四芒星J金属质感J粉色J	双样式J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -4798,16 +4791,12 @@ Dreamqiucn*/astrobox-resource-com-dreamqiu-atlas-dontstarve2a2cbcab:media/icon
 force_paidp�
 liquid_glass液态玻璃res_pack"lingxi-x*xiaomi-band-liquidglass2a6281f7:media/icon-192x192.pngBmedia/cover-1200x800.pngJ玻璃J液态J控制RxiaomiZxmb11nfcZxmb11p�
 cn.koinah.cafestella星光咖啡馆与死神之蝶	quick_app"345nvb532-arch*&astrobox-resource-cn-koinah-cafestella232ee390:media/icon_192.pngBmedia/cover_1200x800_v6.jpgJ视觉小说JgalgameJ剧情RxiaomiZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
-979893598744星轨弹球	watchface"
-lucaswenbo*bin_orbit_pinball2f7a09ef:/media/file_00000000916c920dbade771102718127.pngB/media/file_00000000135491f5b473c670844992a4.jpgJ表盘J互动表盘J游戏J弹球J街机J休闲游戏J星空J霓虹J数字表盘RxiaomiZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb9Zxmb9pZxmws4Zxmws3p�
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 com.jojo.pocketwords腕上单词	quick_app"worldChina1999*pocketwords2cb545da:media/icon.pngB$media/腕上单词-上架封面.webpJ学习J工具J英语RxiaomiZxmrw6p�
 979820261177soahc应用锁	watchface"SYMX514*astrobox-resource-9798202611772eccf92a:media/1000033482.webpBmedia/1000033586.webpJ	应用锁JsoahcJsoahc应用锁J锁J应用RxiaomiZxmb10pp�
 com.whitebearovo.shalujianta杀戮尖塔	quick_app"whitebearovo*.astrobox-resource-com-whitebearovo-shalujianta24cd75ed:media/logo.pngB/media/《杀戮尖塔》史诗宣传海报.webpJ肉鸽J游戏J策略RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher206b43dc:media/65078.pngB!media/Image_1798712948921_582.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pb
 force_paidp�
 io.github.o_o1112.bandcalc极简计算器	quick_app"O-O1112*,astrobox-resource-io-github-o_o1112-bandcalc20b5e028:media/logo_192x192_circle.pngBmedia/astrobox_cover.jpgJ实用工具J	计算器J科学计算J极简J小米手环9ProRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
@@ -4824,4 +4813,18 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.taskschd.cookiecliker星夜曲奇	quick_app"taskschd1145*+astrobox-resource-com-taskschd-cookiecliker20914690:media/logo.pngBmedia/astrobox-gameplay.pngJ休闲游戏J放置挂机J点击游戏J烘焙J解压RxiaomiZxmrw5Z
 xmrw5xringZxmb9pZxmrw6Zxmb10pb
-force_paidp
+force_paidp�
+979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release29133b7d:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pb
+force_paidp�
+moe.mcns.EclipseEclipse星语	quick_app"FelixFan-CN*"astrobox-resource-moe-mcns-eclipse26af1ca6:media/icon_round.pngB.media/504068dfb1bd9227b930db5bda5cb60f_720.pngJAIJ聊天J独立J助手J工具JJSJ脚本RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
+xmws4xringZxmws4Zxmws441Zxmws541Zxmws5b
+force_paidp�
+pastel-glass渐变柔光玻璃res_pack"linkshu-hub*metalglass-xiaomivela-linkshu279abfa6:media/图标_上传用.pngBmedia/封面_图标包.jpgJcoronaJcanopusJpastelglassRxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcZxmb10pZxmb9pp�
+appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher20532f1f:media/65078.pngB!media/Image_1798712948921_582.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pb
+force_paidp�
+com.fortis.reactor能源大亨	quick_app"	Pepsi-wxl*Reactor2bc53764:media/icon.pngBmedia/cover.pngJ经营J建造J研究RxiaomiZxmb9pb
+force_paidp�
+com.fortis.pogocat猫咪大弹跳	quick_app"	Pepsi-wxl*Pogo_Cat27015f6e:media/icon.pngBmedia/cover.pngJ休闲J跳跃J无限模式RxiaomiZxmb9pp�
+979893598744星轨弹球	watchface"
+lucaswenbo*bin_orbit_pinball21a5ba2b:/media/file_00000000916c920dbade771102718127.pngB/media/file_00000000135491f5b473c670844992a4.jpgJ表盘J互动表盘J游戏J弹球J街机J休闲游戏J星空J霓虹J数字表盘RxiaomiZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb9Zxmb9pZxmws4Zxmws3Zxmb11Zxmb11nfcp
